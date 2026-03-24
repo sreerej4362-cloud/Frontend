@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinterest Style Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* FILTER BUTTONS */
+.filters{
+    display:flex;
+    gap:12px;
+    padding:15px 20px;
+    position:sticky;
+    top:0;
+    background:#fff;
+    z-index:10;
+}
+
+.filters button{
+    padding:8px 16px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    background:#eee;
+    font-size:14px;
+}
+
+.filters button.active{
+    background:#e8c6b8;
+}
+
+/* GALLERY */
+.gallery{
+    column-count:4;
+    column-gap:15px;
+    padding:20px;
+}
+
+.card{
+    background:#fff;
+    margin-bottom:15px;
+    border-radius:16px;
+    overflow:hidden;
+    break-inside:avoid;
+    box-shadow:0 4px 8px rgba(0,0,0,0.08);
+}
+
+.card img{
+    width:100%;
+    display:block;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.05);
+}
+
+.card .text{
+    padding:10px;
+    font-size:14px;
+    color:#333;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+    .gallery{ column-count:3; }
+}
+@media(max-width:768px){
+    .gallery{ column-count:2; }
+}
+@media(max-width:480px){
+    .gallery{ column-count:1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- FILTER BUTTONS -->
+<div class="filters">
+    <button class="active">Tourist</button>
+    <button>Kerala tourist</button>
+    <button>Video</button>
+    <button>Hidden</button>
+</div>
+
+<!-- IMAGE GRID -->
+<div class="gallery">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <div class="text">Echo Point, Munnar</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b">
+        <div class="text">Tea Plantations</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1600488999575-1a7b0a7f57c6">
+        <div class="text">Hill View</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+        <div class="text">Mountain Road</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+        <div class="text">Resort Stay</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+        <div class="text">Forest Mist</div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c">
+        <div class="text">Sunrise Lake</div>
+    </div>
+
+</div>
+
+</body>
+</html>

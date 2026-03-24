@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head>  
+
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <style>
+      html{
+        scroll-behavior: smooth;
+      }
+        body{
+          
+            background-color:black;
+            background: linear-gradient(rgb(46, 22, 68),rgb(0, 0, 0),rgba(46, 22, 68));
+             /* background: radial-gradient(circle at bottom, rgb(79,51,77), #050814 60%, rgb(79,51,77)); */
+           
+         
+        }
+        nav{
+            
+            background-color:rgb(0, 0, 0);
+            /* background: linear-gradient(rgb(230,0,255),rgb(197, 129, 211),rgb(230,0,255)); */
+        }
+        .mainnav{
+          position:fixed;
+          top:0;
+          width: 100%;
+          z-index: 1050;
+
+        }
+        .navbutton:hover{
+            background-color: black;
+            border: 1px solid black;
+        }
+        .navbutton{
+            color: black;
+            border:none;
+        }
+        .hero{
+          
+            display: block;
+            margin: auto;
+            width: 50%;
+            
+            
+        }
+        .Featured::before{
+          content: "";
+        }
+        .Featured{
+          border-top: 2px solid rgb(39, 38, 38);
+          padding-top: 30px;
+        }
+        .collection{
+          
+          display: flex;
+          justify-content: center;
+          gap: 100px;
+        }
+        .card:hover{
+          cursor:pointer;
+          transform: translateY(-10px);
+          box-shadow: 0 6px 9px rgb(114, 1, 221);
+          
+          
+        }
+        
+        
+        .men{
+          border-top: 2px solid rgb(39, 38, 38) ;
+          padding-top: 40px;
+        }
+        
+        .maindiv{
+          padding-left: 20px;
+          padding-right: 10px;
+        }
+        .maindiv:hover{
+          box-shadow: 10px solid #dddddd;
+        
+        }
+        .container{
+          
+          border-top: 2px solid rgb(39, 38, 38);
+        }
+        .containers{
+          text-align: center;
+          background-color:whitesmoke;
+        }
+        .card{
+          color: azure;
+          background-color: #1c1c1c;
+          box-shadow: 0 10px 25px rgba(0, 0, 0, .6);
+            transition: .3s;
+          
+        }
+        .card-img-top{
+          height: 250px;
+        }
+        
+        
+        
+        .cards{
+          border-radius: 10px;
+        }
+        /* .navbar-brand{ */
+           /* font-family:'Poppins',sans-serif; */
+          /* font-size:28px; */
+           /* font-weight:600;/ */
+           /* color:#a855f7; */
+          /* text-shadow:0 0 10px rgba(168,85,247,0.8); */
+         /* } */
+        .logo{
+    font-size:28px;
+    font-weight:600;
+    color:#ca44ff;
+    text-shadow:0 0 10px rgba(168, 61, 255, 0.8);
+     font-family:'Poppins',sans-serif;
+        }
+        .cards1{
+          background-color: black;
+          /* background: linear-gradient( rgb(46, 22, 68),rgb(0, 0, 0),rgba(46, 22, 68)); */
+          border-radius: 2px;
+          border-style:groove;
+          box-shadow: #dddddd;
+        }
+      
+        
+    </style>
+</head>
+<body>
+  
+    <nav id="navbar-example2" class="mainnav navbar navbar-light  px-3">
+  <!-- <p class="navbar-brand fw-bolder text-black " href="#">LAZLY CREATIONS</p> -->
+    <div class="logo">lazly creates</div>
+  <ul class="nav nav-pills">
+    <li class="nav-item">
+      <a class="nav-link text-warning" href="http://127.0.0.1:5501/mainpage2.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link text-warning" href="http://127.0.0.1:5501/contact.html">Contact me</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link text-warning" href="http://127.0.0.1:5501/aboutme.html">About me</a>
+    </li>
+    <li class="nav-item dropdown">
+      
+        
+        
+      </ul>
+    </li>
+    
+  </ul>  
+</nav><br>
+<div class="maindiv">
+<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-offset="0" class="scrollspy-example" tabindex="0">
+  <h4 id="scrollspyHeading1"></h4>
+  <div class="row">
+  <img src="" class="hero">
+    
+</div>
+  <br>
+  </div><br>
+  <!-- premium section -->
+  <h4 id="" class=" text-white">GAME POSTERS</h4><br>
+  <div class="collection row">
+
+  <div class=" card col-xl-4" style="width:18rem;">
+  <img src="e9ead4d4d84c70afbe4e4adf7dcb6a18.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">SECURITY</h5>
+  
+    
+  </div>
+</div>
+<div class=" card col-xl-4" style="width: 18rem;">
+  <img src="cb58a6ea8a35bd5a1f470fd0870f0a86.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">DOCTOR STRANGE</h5>
+   
+    
+  </div>
+  </div>
+  <div class=" card col-xl-4" style="width: 18rem;">
+  <img src="BMW.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">FORZA HORIZON</h5>
+   
+    
+  </div>
+  </div>
+<div class=" card col-xl-4" style="width: 18rem; ">
+  <img src="SPI.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">SPIDER-MAN</h5>
+    
+    
+  </div>
+</div>
+  </div>
+  <br>
+  <br>
+  <br>
+  <div class="collection row">
+    <div class="card" style="width: 18rem;">
+  <img src="60537b2c8374a7ee85bfdfbfec761455.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">CALL OF DUTY</h5>
+   
+   
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="1c8c149d96ab60b37cfb65f351bcfe9b.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">COD MOBILE</h5>
+    
+   
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="valo.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">VALORANT</h5>
+    
+   
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="2bec89ae19c2c9169bc3b35886c64227.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">LETHAL GROUND</h5>
+   
+   
+  </div>
+</div>
+  </div><br><br>
+<br>
+<!-- normal posters -->
+
+  <h4 id="scrollspyHeading3" class="men text-white">MY WORKS</h4><br>
+
+  <div class="collection row">
+    <div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps1.jpg" style="height: 25rem; " class="card-img-top" alt="...">
+  <div class="card-body">
+    
+
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps2.jpg" style="height:25rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+   
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps3.jpg"style="height:22rem; class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card"style="width: 18rem; height: 22rem;">
+  <img src="ps4.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+   
+  </div>
+</div>
+</div>
+<br><br><br>
+
+<div class="collection row">
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps5.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps6.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card"style="width: 18rem; height: 22rem;">
+  <img src="ps7.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps8.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+  
+  </div>
+</div>
+</div>
+<br>
+<br>
+<br>
+<div class="collection row">
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps9.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps10.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps11.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+    
+  </div>
+</div>
+<div class="card" style="width: 18rem; height: 22rem;">
+  <img src="ps12.jpg" style="height: 22rem;" class="card-img-top" alt="...">
+  <div class="card-body">
+  
+  </div>
+</div>
+</div>
+
+
+  
+</div>
+
+<br><br><br><br><br><br>
+<!-- contact -->
+ <div class="iii">
+<footer>
+  <div class="container my-5"><br><br>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      
+      <div class="cards1  text-white p-4">
+        <h3 class="text-center mb-4">Contact Us</h3>
+
+        <form>
+          
+        <div class="mb-3">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-control" placeholder="Enter your name">
+        </div>
+
+          
+        <div class="mb-3">
+        <label class="form-label">Email address</label>
+        <input type="email" class="form-control" placeholder="Enter your email">
+        </div><br>
+
+         
+       
+
+          
+        <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" rows="4" placeholder="Your message"></textarea>
+        </div>
+
+          
+        <div class="d-grid">
+        <button type="submit" class="btn btn-warning">Send messge</button>
+        </div>
+        </form>
+</div>
+      </div>
+
+    </div>
+  </div>
+</div> 
+
+      </div>
+    </div>
+  </div>
+  <div class="text-center p-3 bg-dark text-white">
+    © 2026 LAZLY CREATES. All rights reserved.
+  </div>
+
+
+</footer>
+
+</div>
+</body>
+</html>

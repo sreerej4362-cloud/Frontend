@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title> Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+        }
+
+        /* NAVBAR */
+        header {
+            width: 100%;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 600;
+            color: #a855f7;
+            text-shadow: 0 0 10px rgba(168, 85, 247, 0.8);
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #bbb;
+            font-size: 15px;
+        }
+
+        nav a.active,
+        nav a:hover {
+            color: #a855f7;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .badge {
+            padding: 10px 22px;
+            border-radius: 30px;
+            background: rgba(168, 85, 247, 0.2);
+            color: #d8b4fe;
+            border: 1px solid rgba(168, 85, 247, 0.5);
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            font-weight: 700;
+        }
+
+        .hero h1 span {
+            color: #a855f7;
+        }
+
+        .hero h2 {
+            margin-top: 15px;
+            font-weight: 500;
+            font-size: 32px;
+            color: #ddd;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin-top: 20px;
+            color: #aaa;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* BUTTONS */
+        .buttons {
+            margin-top: 40px;
+            display: flex;
+            gap: 25px;
+        }
+
+        .btn-primary {
+            padding: 14px 34px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #a855f7, #7c3aed);
+            border: none;
+            color: #fff;
+            font-size: 15px;
+            cursor: pointer;
+            box-shadow: 0 0 25px rgba(168, 85, 247, 0.6);
+        }
+
+        .btn-outline {
+            padding: 14px 34px;
+            border-radius: 30px;
+            background: transparent;
+            border: 2px solid #7c3aed;
+            color: #fff;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .btn-outline:hover {
+            background: #7c3aed;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px) {
+            header {
+                padding: 20px 30px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">lazly creates</div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="http://127.0.0.1:5501/aboutme.html">About</a>
+            <a href="http://127.0.0.1:5501/contact.html">Contact</a>
+            <a class="login nav-link text-white" href="http://127.0.0.1:5501/login.html">login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="badge">Available for new works</div>
+
+        <h1>Hey!, I am <span>SREEREJ</span></h1>
+        <h2>GRAPHIC DESIGNER</h2>
+
+        <p>
+            ​Freelance doesn't mean free. <br>
+            It means freedom to choose the stories that matter.
+        </p>
+
+        <div class="buttons">
+            <a class="btn-primary" href="http://127.0.0.1:5501/project2.html">View My Work</a>
+            <!-- <button class="btn-outline">Get in Touch</button> -->
+        </div>
+    </section>
+
+</body>
+
+</html>

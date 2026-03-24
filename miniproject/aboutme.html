@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio Hero</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000000;
+}
+
+.hero{
+    display:flex;
+    height:100vh;
+    width:100%;
+}
+
+/* LEFT SECTION */
+.left{
+    width:70%;
+    padding:80px;
+    color: white;
+}
+
+.left h4{
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.left h1{
+    font-size:48px;
+    font-weight:900;
+    margin-bottom:10px;
+}
+
+.left h1 span{
+    color:#a855f7;
+}
+
+.role{
+    display:inline-block;
+    background:#a855f7;
+    color:#f1eeee;
+    padding:5px 12px;
+    font-size:14px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.left p{
+    margin-top:20px;
+    color:#ffffff;
+    line-height:1.6;
+    max-width:400px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 28px;
+    background:#a855f7;
+    color:#ffffff;
+    font-weight:700;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+/* RIGHT SECTION */
+.right{
+    width:50%;
+    background:#eaeaea;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.right img{
+    width:100%;
+    filter:grayscale(100%);
+}
+
+/* ICON BAR */
+.icons{
+    position:absolute;
+    right:30px;
+    top:50%;
+    transform:translateY(-50%);
+    background:#a855f7;
+    border-radius:30px;
+    padding:15px 10px;
+}
+
+.icons div{
+    margin:18px 0;
+    font-size:18px;
+    text-align:center;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+
+    <div class="left">
+        <h4>HI THERE!</h4>
+        <h1>I’M <span>SREEREJ</span></h1>
+
+        <div class="role">GRAPHIC DESIGNER</div>
+
+        <p>
+            I am a dedicated freelance graphic designer with a strong passion for creating visually engaging and meaningful designs. With a creative mindset and a detail-oriented approach, I help individuals, startups, and businesses communicate their ideas through powerful visual storytelling. My work focuses on combining creativity with strategy to deliver designs that are not only visually appealing but also purposeful and effective. <br>
+As a freelancer, I work closely with clients to understand their goals, brand identity, and target audience. This collaborative approach allows me to craft customized design solutions that reflect each client’s unique vision. From concept development to final execution, I ensure that every design aligns with the client’s objectives and enhances their brand presence.
+        </p>
+
+        <!-- <a href="#" class="btn">MORE ABOUT ME</a> -->
+    </div>
+
+    <div class="right">
+        <!-- Replace src with your image -->
+        <img src="IMG-20260109-WA0092.jpg" alt="Profile">
+
+        <!-- <div class="icons"> -->
+            <!-- <div>🏠</div>
+            <div>👤</div>
+            <div>💼</div>
+            <div>📷</div>
+            <div>✉️</div> -->
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

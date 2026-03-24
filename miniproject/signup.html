@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Music Sign Up</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#000000;
+    /* background: radial-gradient(circle at bottom, #7c2cff, #050814 60%,#7c2cff); */
+      background: radial-gradient(circle at bottom, rgb(79,51,77), #050814 60%, rgb(79,51,77));
+    
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    height:600px;
+    background:#fff;
+    border-radius:20px;
+    display:flex;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+.left{
+    width:45%;
+    /* background:linear-gradient(rgba(120,130,255,0.85),rgba(120,130,255,0.85)), */
+    background-image: url("ps3.jpg");
+              
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+}
+.left h3{
+    font-weight:400;
+    font-size:18px;
+}
+.left h1{
+    font-size:28px;
+    font-weight:600;
+    margin-top:5px;
+}
+.right{
+    width:55%;
+    padding:40px 60px;
+}
+.right h2{
+    text-align:center;
+    color:#6b6efb;
+    margin-bottom:25px;
+}
+.row{
+    display:flex;
+    gap:15px;
+}
+input{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    margin-bottom:15px;
+    font-size:14px;
+}
+label{
+    font-size:13px;
+    color:#555;
+    margin-bottom:5px;
+    display:block;
+}
+.checkbox{
+    display:flex;
+    align-items:center;
+    font-size:13px;
+    color:#555;
+    margin:10px 0 20px;
+}
+.checkbox input{
+    width:auto;
+    margin-right:8px;
+}
+button{
+    width:100%;
+    padding:13px;
+    background:#7a7efb;
+    border:none;
+    border-radius:10px;
+    color:#fff;
+    font-size:15px;
+    cursor:pointer;
+}
+.or{
+    text-align:center;
+    margin:18px 0;
+    font-size:13px;
+    color:#777;
+}
+.social{
+    display:flex;
+    gap:15px;
+}
+.social button{
+    background:#fff;
+    color:#333;
+    border:1px solid #ddd;
+}
+.footer{
+    text-align:center;
+    margin-top:18px;
+    font-size:13px;
+}
+.footer a{
+    color:#6b6efb;
+    text-decoration:none;
+}
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+        height:auto;
+    }
+    .left,.right{
+        width:100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="left">
+        <h3></h3>
+        <h1></h1>
+    </div>
+
+    <div class="right">
+        <h2>Sign Up</h2>
+
+        <div class="row">
+            <div>
+                <label>First Name</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>Last Name</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Password</label>
+        <input type="password">
+
+        <label>Re-enter password</label>
+        <input type="password">
+
+        <div class="checkbox">
+            <input type="checkbox">
+            <span>I’ve read and agree with Terms of Service and Privacy Policy</span>
+        </div>
+
+        <button>Sign up</button>
+
+       
+
+        
+
+        <div class="footer">
+            Already have an account? <a href="http://127.0.0.1:5501/login.html">Sign in</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at bottom, #7c2cff, #050814 60%);
+    /* background: radial-gradient(circle at bottom, rgb(79,51,77), #050814 60%,); */
+    
+    color: #fff;
+}
+
+
+
+.logo {
+    font-weight: 900;
+    font-size: 18px;
+    padding-left: 450px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+
+
+
+
+
+/* ---------- LOGIN CARD ---------- */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 120px);
+}
+
+.card {
+    width: 660px;
+    padding: 30px;
+    background: rgba(20, 20, 40, 0.75);
+    border-radius: 16px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.card h2 {
+    margin-bottom: 6px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+
+/* ---------- INPUTS ---------- */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #0f1328;
+    color: #fff;
+}
+
+input::placeholder {
+    color: #666;
+}
+
+/* ---------- LOGIN BUTTON ---------- */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    background: linear-gradient(135deg, #a855f7, #7c3aed);
+    color: #fff;
+}
+
+.links {
+    margin-top: 14px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.links a {
+    color: #9b5cff;
+    text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <!-- <div class="logo">LAZLY CREATIONS</div> -->
+
+      
+    </div>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <h2>Login</h2>
+        <p>Sign in to access your account</p>
+
+       
+
+        <input type="text" placeholder="Email or username">
+        <input type="password" placeholder="Password">
+
+        <button class="btn-login">Login</button>
+
+        <div class="links">
+            <p><a href="http://127.0.0.1:5501/forgot.html#">Forgot password?</a></p>
+            <p>Need an account? <a href="http://127.0.0.1:5501/signup.html">Sign up</a></p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
